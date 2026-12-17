@@ -1,0 +1,11 @@
+Metric,Before Cleaning,After Cleaning
+Total Rows,12100,12000
+Total Columns,11,11
+Missing Values,550,180
+Duplicate Rows,100,0
+Negative Quantities,12,0
+Quantity = 99,13,0
+Negative Unit Prices,8,0
+Missing Unit Prices,122,0
+Missing Discounts,96,0
+Reconstructed Unit Prices,0,8
