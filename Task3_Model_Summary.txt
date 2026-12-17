@@ -1,0 +1,67 @@
+
+WEEK 2 - TASK 3
+SALES PREDICTION USING MACHINE LEARNING
+========================================
+
+1. PROJECT OBJECTIVE
+The objective was to build regression models
+to estimate retail sales amounts using order details.
+
+2. DATASET
+Total records: 12000
+Training records: 9600
+Testing records: 2400
+
+3. MODELS DEVELOPED
+- Linear Regression
+- Random Forest Regression
+- Tuned Random Forest Regression
+
+4. MODEL PERFORMANCE
+
+Linear Regression:
+MAE: 306.40
+RMSE: 428.30
+R2 Score: 0.8400
+
+Random Forest:
+MAE: 14.11
+RMSE: 31.46
+R2 Score: 0.9991
+
+Tuned Random Forest:
+MAE: 13.63
+RMSE: 30.26
+R2 Score: 0.9992
+
+5. BEST MODEL
+Tuned Random Forest Regression
+
+6. FEATURE IMPORTANCE
+The most important features were:
+- Unit Price
+- Quantity
+- Discount Percentage
+
+7. BUSINESS INTERPRETATION
+The tuned Random Forest achieved an R2 score
+of 0.9992 on the test dataset.
+Its MAE was Rs. 13.63.
+
+This model estimates transaction sales amounts
+based on the available order details.
+
+8. LIMITATIONS
+- The dataset covers historical transactions from 2024.
+- Sales amount is closely related to quantity,
+  unit price and discount percentage.
+- The high R2 score should not be interpreted
+  as proof of future demand forecasting ability.
+- Additional time-based and external business
+  data would be needed for demand forecasting.
+
+9. CONCLUSION
+The Tuned Random Forest achieved the lowest
+prediction errors among the three tested models.
+It was selected as the best-performing model
+for this transaction-level sales estimation task.
